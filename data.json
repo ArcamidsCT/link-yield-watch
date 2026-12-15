@@ -1,13 +1,13 @@
 {
-  "readAt": "2026-12-14T23:30:17.202Z",
-  "block": 26631819,
+  "readAt": "2026-12-15T16:59:18.622Z",
+  "block": 26637053,
   "pool": "0xBc10f2E862ED4502144c7d632a3459F49DFCDB5e",
   "maxPoolSize": 40875000.00000001,
-  "totalStaked": 40874850.00000001,
+  "totalStaked": 40875000.00000001,
   "minPerStaker": 1,
   "maxPerStaker": 15000,
   "active": true,
-  "available": 150,
-  "isOpen": true,
-  "alertSent": true
+  "available": 0,
+  "isOpen": false,
+  "alertSent": false
 }
