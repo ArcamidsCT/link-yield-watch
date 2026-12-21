@@ -4,28 +4,28 @@
   "chain": "Ethereum",
   "symbol": "STLINK",
   "apy": 4.96,
-  "tvlUsd": 54290414
+  "tvlUsd": 54515319
  },
  {
   "project": "aave-v3",
   "chain": "Ethereum",
   "symbol": "LINK",
   "apy": 0.01,
-  "tvlUsd": 52410297
+  "tvlUsd": 52596978
  },
  {
   "project": "aave-v4",
   "chain": "Ethereum",
   "symbol": "LINK",
   "apy": 0,
-  "tvlUsd": 6291250
+  "tvlUsd": 6321746
  },
  {
   "project": "compound-v3",
   "chain": "Ethereum",
   "symbol": "LINK",
   "apy": 0,
-  "tvlUsd": 4293465
+  "tvlUsd": 4315161
  },
  {
   "project": "bancor-v3",
@@ -46,20 +46,20 @@
   "chain": "Arbitrum",
   "symbol": "LINK",
   "apy": 0.01,
-  "tvlUsd": 1844620
+  "tvlUsd": 1850975
  },
  {
   "project": "uniswap-v4",
   "chain": "Ethereum",
   "symbol": "ETH-LINK",
-  "apy": 5.49,
-  "tvlUsd": 1715969
+  "apy": 5.47,
+  "tvlUsd": 1721630
  },
  {
   "project": "beefy",
   "chain": "Ethereum",
   "symbol": "STLINK-LINK",
   "apy": 3.5,
-  "tvlUsd": 1395937
+  "tvlUsd": 1402851
  }
 ]
